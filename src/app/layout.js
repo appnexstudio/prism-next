@@ -1,5 +1,6 @@
 import { DM_Sans, Space_Mono } from "next/font/google";
 import "./globals.css";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 const dmSans = DM_Sans({
   variable: "--font-dm-sans",
@@ -54,8 +55,14 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body suppressHydrationWarning className={`${dmSans.variable} ${spaceMono.variable} min-h-full antialiased`}>
+      <body
+        suppressHydrationWarning
+        className={`${dmSans.variable} ${spaceMono.variable} min-h-full antialiased`}
+      >
         {children}
+
+        {/* 👇 هنا بالظبط */}
+        <SpeedInsights />
       </body>
     </html>
   );
