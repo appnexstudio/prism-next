@@ -1,0 +1,37 @@
+[
+  {
+    "id": "2e1cd1a6-4aec-4e8a-b8ef-8d28ace2e8c0",
+    "email": "clear.sky2090@gmail.com",
+    "name": "Mohammed Magdy",
+    "passwordHash": "d15d8122-45c0-4130-bb97-e8c02ea10b8c:8c55cdf38dfab270bdfaf0ae16993cd3a1c05a684a834c4fbf20655f15909fc5c59e6891eca518bbaa337e5cb1881388612d43dfca64203915a4ebe830bc6dfc",
+    "createdAt": "2026-05-02T23:47:45.405Z"
+  },
+  {
+    "id": "409e3842-030c-48ef-a6a8-90c2d03e0008",
+    "email": "codex+5b92d2e0@example.com",
+    "name": "Codex Test",
+    "passwordHash": "d20e4314-b8e9-4401-b296-db2798cbe7b6:004c352500eeb5a6a80d957af81e5ca66066b02c5237118f3831211145d7daa8a52fc95973585d8c6520ed32e890002c84ecfce1331ff80cb074d3eff6b71b23",
+    "createdAt": "2026-05-03T01:38:47.265Z"
+  },
+  {
+    "id": "93a1d14e-c0b8-4ab2-acda-33284cb8aecf",
+    "email": "codex+f56735cd@example.com",
+    "name": "Codex Test",
+    "passwordHash": "8de6404f-af93-4b3c-a84d-bdfe1656fd70:86a4f14afac21fd873b648cc09cfa60e6629b7a6d362cbabaf1f502e81e64805fa83b9a9bcef9e496d13ae6a8fa1525cde2d3b31895eace3dee7609ccbccefef",
+    "createdAt": "2026-05-03T01:39:13.582Z"
+  },
+  {
+    "id": "582cfcf7-965c-41b1-ab1f-68be04c3dd70",
+    "email": "codex+c93b2d32@example.com",
+    "name": "Codex Test",
+    "passwordHash": "fb15412a-8e01-4f12-aaad-c1f223bf4016:f9cd1d6bf7e95286e7363723b08d10b875c4d39e476c4dbd6b6f8f72b52d83858fedb14be7fa93fa5e24becc3ea38f6ccc0deabc1906d89d40fb0c7920ecc444",
+    "createdAt": "2026-05-03T01:39:13.807Z"
+  },
+  {
+    "id": "4f84a774-244e-47c1-9434-6de40d9dfeb0",
+    "email": "codex+e06b4f79@example.com",
+    "name": "Codex Test",
+    "passwordHash": "f37a6846-db49-4dee-82eb-d3c4876d0440:e39268f952968af584cde1c940c427c70c13c7427e20c8ae6c0ba2c6317281343aa4ac0dd090f4560fa892f558a9ed675f29080cffc0451cd649ce7c77c0e1d8",
+    "createdAt": "2026-05-03T01:43:58.052Z"
+  }
+]
